@@ -22,6 +22,20 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 30,
+            "extraMavenRepos": [
+              "https://maven.waltid.dev/releases",
+              "https://maven.waltid.dev/snapshots"
+            ]
+          }
+        }
+      ]
+    ]
   }
 }

@@ -21,6 +21,7 @@ android {
   defaultConfig {
     versionCode 1
     versionName "0.1.0"
+    minSdkVersion 30
   }
   buildFeatures {
     compose true
@@ -31,6 +32,21 @@ android {
 }
 
 dependencies {
+  // walt.id
+  implementation 'id.walt.crypto:waltid-crypto:0.20.4'
+  implementation 'id.walt.did:waltid-did:0.20.4'
+  implementation 'id.walt.wallet:waltid-core-wallet:0.20.4'
+  implementation 'id.walt.openid4vc:waltid-openid4vc:0.20.4'
+  implementation 'id.walt.credentials:waltid-digital-credentials:0.20.4'
+
+  // walt.id dependencies
+  implementation 'io.ktor:ktor-client-okhttp:3.3.3'
+  implementation 'org.jetbrains.kotlinx:kotlinx-serialization-json:1.10.1-waltid_20260309-SNAPSHOT'
+  implementation 'org.jetbrains.kotlinx:kotlinx-serialization-cbor:1.10.1-waltid_20260309-SNAPSHOT'
+  implementation 'org.bouncycastle:bcprov-lts8on:2.73.10'
+
+  implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0"
+  implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0"
   implementation 'androidx.compose.foundation:foundation-android:1.10.6'
   implementation 'androidx.compose.ui:ui-android:1.10.6'
   implementation 'androidx.compose.material3:material3-android:1.5.0-alpha17'
