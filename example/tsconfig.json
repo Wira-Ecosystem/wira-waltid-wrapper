@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "wira-waltid-wrapper": ["../src/index"],
+      "wira-waltid-wrapper/*": ["../src/*"]
+    }
+  }
+}
